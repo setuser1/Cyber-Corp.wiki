@@ -1,1 +1,1 @@
-We're currently working on random code here and there.
+We're currently working on some games.
