@@ -1,1 +1,1 @@
-We're currently working on some games.
+We're currently working on a server.
